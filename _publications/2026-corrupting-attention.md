@@ -34,9 +34,9 @@ summary: >-
   Driving the model's own attention toward a corrupted target collapses
   detection.
 
-paper_url: "https://arxiv.org/abs/2608.06674"
+paper_url: "https://arxiv.org/pdf/2608.06674" 
 code_url: ""
-project_url: ""
+project_url: "https://parapet-research.github.io/attention-corruption-web/"
 
 bibtex: |
   @article{jayasundara2026corrupting,
