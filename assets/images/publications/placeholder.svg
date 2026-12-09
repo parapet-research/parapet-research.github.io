@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Shown for a paper whose `image` is empty. Transparent, so the tile
+       colour behind it follows the light/dark theme. -->
+  <path d="M95 225 H125 V175 H155 V225 H185 V175 H215 V225 H245 V175 H275 V225 H305"
+        fill="none" stroke="#9AA0A6" stroke-width="6" stroke-linejoin="miter"/>
+</svg>

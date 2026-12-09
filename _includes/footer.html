@@ -1,0 +1,12 @@
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__row">
+      <p class="footer__title">© {{ site.time | date: "%Y" }} {{ site.title }}</p>
+      {%- if site.github_url and site.github_url != "" %}
+      <nav class="footer__links" aria-label="Elsewhere">
+        <a href="{{ site.github_url }}" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      {%- endif %}
+    </div>
+  </div>
+</footer>

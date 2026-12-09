@@ -1,0 +1,40 @@
+{%- comment -%}
+  Site-wide top bar. Links come from _data/navigation.yml; a link with
+  `enabled: false` is drawn greyed out and is not clickable.
+{%- endcomment -%}
+<header class="topbar site-topbar" id="topbar">
+  <div class="topbar__inner">
+
+    <a class="topbar__brand site-brand" href="{{ '/' | relative_url }}">{{ site.brand }}</a>
+
+    <nav class="topbar__nav" id="site-nav" aria-label="Site">
+      {%- for item in site.data.navigation %}
+        {%- if item.enabled %}
+          {%- comment -%} Active on its own page and on any page below it, except Home. {%- endcomment -%}
+          {%- assign prefix = page.url | slice: 0, item.url.size -%}
+          {%- assign active = false -%}
+          {%- if page.url == item.url -%}
+            {%- assign active = true -%}
+          {%- elsif item.url != "/" and prefix == item.url -%}
+            {%- assign active = true -%}
+          {%- endif %}
+      <a href="{{ item.url | relative_url }}"{% if active %} class="is-active" aria-current="page"{% endif %}>{{ item.label }}</a>
+        {%- else %}
+      <span class="is-disabled" aria-disabled="true" title="Coming soon">{{ item.label }}<span class="visually-hidden"> (coming soon)</span></span>
+        {%- endif %}
+      {%- endfor %}
+    </nav>
+
+    <div class="topbar__actions">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+        <span class="icon-btn__sun">{% include icon.html name="sun" %}</span>
+        <span class="icon-btn__moon">{% include icon.html name="moon" %}</span>
+      </button>
+
+      <button class="icon-btn topbar__menu" id="menu-toggle" type="button" aria-label="Open site menu" aria-controls="site-nav" aria-expanded="false">
+        {% include icon.html name="menu" %}
+      </button>
+    </div>
+
+  </div>
+</header>

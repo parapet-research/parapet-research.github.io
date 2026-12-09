@@ -1,0 +1,51 @@
+# =============================================================================
+#  PARAPET SITE CONFIG
+# =============================================================================
+#  Restart `jekyll serve` after editing this file; it is not live-reloaded.
+#  Top-bar links live in _data/navigation.yml, people in _data/members.yml,
+#  and each paper is one file in _publications/. See README.md.
+# =============================================================================
+
+
+# --- Site basics -------------------------------------------------------------
+title: "PARAPET Research"
+description: "PARAPET Research — Perception, Adversary-aware, Resilient And Predictive, Explainable Trust. Trustworthy multimodal AI for security, human behaviour, and resilient decision-making."
+
+# The wordmark at the top left of every page.
+brand: "PARAPET"
+
+# Organisation site: served from the root of the domain, so baseurl is empty.
+url: "https://parapet-research.github.io"
+baseurl: ""
+
+# Linked from the footer.
+github_url: "https://github.com/parapet-research"
+
+
+# --- Content -----------------------------------------------------------------
+# One file per paper in _publications/. `output: false` because each paper's
+# own project page is hosted in its own repository; this site only lists them.
+collections:
+  publications:
+    output: false
+
+defaults:
+  - scope: { path: "", type: "pages" }
+    values: { layout: "default" }
+
+
+# --- Jekyll internals (safe to ignore) ---------------------------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# Folders starting with "_" (such as _archive/) are never published, so they
+# need no entry here.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache

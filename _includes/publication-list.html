@@ -1,0 +1,17 @@
+{%- comment -%}
+  The list of papers in _publications/, newest first (by each file's `date`).
+
+    {% include publication-list.html %}            every paper
+    {% include publication-list.html limit=5 %}    the five newest, e.g. for a
+                                                   "Latest Publications" block
+{%- endcomment -%}
+{%- assign pubs = site.publications | sort: "date" | reverse -%}
+{%- if pubs.size > 0 %}
+<ol class="pubs">
+  {%- for pub in pubs limit: include.limit %}
+  {% include publication.html pub=pub %}
+  {%- endfor %}
+</ol>
+{%- else %}
+<p class="pubs__empty">No publications listed yet.</p>
+{%- endif %}

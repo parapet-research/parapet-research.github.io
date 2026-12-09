@@ -1,0 +1,24 @@
+{%- comment -%}
+  One shared popup for every "Cite" button on the page. site.js copies the
+  clicked paper's BibTeX (from its <template data-bibtex>) into it and opens it.
+  Closes with Esc, the close button, or a click on the dimmed backdrop.
+{%- endcomment -%}
+<dialog class="cite-dialog" id="cite-dialog" aria-labelledby="cite-dialog-title">
+  <div class="cite-dialog__head">
+    <div class="cite-dialog__heading">
+      <h2 class="cite-dialog__title" id="cite-dialog-title">Cite this paper</h2>
+      <p class="cite-dialog__paper" id="cite-dialog-paper"></p>
+    </div>
+    <div class="cite-dialog__actions">
+      <button class="cite__copy" type="button" data-copy-target="cite-dialog-code">
+        {% include icon.html name="copy" %}<span>Copy</span>
+      </button>
+      <button class="icon-btn" type="button" data-cite-close aria-label="Close">
+        {% include icon.html name="close" %}
+      </button>
+    </div>
+  </div>
+  <div class="cite">
+    <pre class="cite__code"><code id="cite-dialog-code"></code></pre>
+  </div>
+</dialog>

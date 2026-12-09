@@ -1,0 +1,29 @@
+# =============================================================================
+#  TOP-BAR LINKS, in the order they appear
+# =============================================================================
+#  enabled: false  shows the label greyed out with a "coming soon" hint and no
+#                  link. Flip it to true once the page at `url` exists.
+#
+#  A link is highlighted on its own page, and on any page below it
+#  (e.g. Members stays highlighted on /members/jane-doe/).
+# =============================================================================
+
+- label: "Home"
+  url: "/"
+  enabled: false
+
+- label: "Publications"
+  url: "/publications/"
+  enabled: true
+
+- label: "News"
+  url: "/news/"
+  enabled: false
+
+- label: "Members"
+  url: "/members/"
+  enabled: false
+
+- label: "Contact"
+  url: "/contact/"
+  enabled: false

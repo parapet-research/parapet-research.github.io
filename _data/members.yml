@@ -1,0 +1,34 @@
+# =============================================================================
+#  MEMBERS — one entry per person in the unit
+# =============================================================================
+#  Nothing here is shown on the site yet. It exists so that:
+#
+#   1. A paper can name an author by id instead of typing their name and link:
+#
+#        authors:
+#          - member: jane-doe          # name + link come from this file
+#          - name: "Outside Collaborator"
+#
+#      Change a member's link here once and every paper they are on updates.
+#
+#   2. The future Members page can be built straight from this file.
+#
+#  The id (the `jane-doe:` line) is lowercase-with-hyphens and never changes,
+#  even if the person's display name does. It will become their page address,
+#  /members/jane-doe/.
+#
+#  Fields
+#    name    required  Display name, spelled as on their papers.
+#    url     optional  Personal homepage or Google Scholar profile. Used as the
+#                      link on their name in publication author lists.
+#    role    optional  e.g. "PhD Student", "Postdoctoral Fellow". (Members page)
+#    photo   optional  Square image in assets/images/members/. (Members page)
+#
+#  Example — copy it below this comment block and remove the leading "# ":
+#
+#  jane-doe:
+#    name: "Jane Doe"
+#    url: "https://scholar.google.com/citations?user=XXXXXXXX"
+#    role: "PhD Student"
+#    photo: "jane-doe.jpg"
+# =============================================================================

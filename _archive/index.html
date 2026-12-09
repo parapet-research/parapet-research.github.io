@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PARAPET Research Unit</title>
+<meta name="description" content="PARAPET Research Unit — Perception, Adversary-aware, Resilient And Predictive, Explainable Trust. Trustworthy multimodal AI for security, human behaviour, and resilient decision-making." />
+
+<!-- Crenellation favicon (the parapet motif) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F7F6F1'/%3E%3Cpath d='M4 22h4v-6h4v6h4v-6h4v6h4v-6h4' fill='none' stroke='%232E5B60' stroke-width='2'/%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --paper:#F7F6F1;
+    --ink:#1C2530;
+    --slate:#5C6470;
+    --hair:#E2DFD6;
+    --accent:#2E5B60;
+    --accent-dark:#213F43;
+    --measure:64ch;
+  }
+
+  *{box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Source Serif 4",Georgia,serif;
+    font-size:18px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{color:var(--accent-dark);text-decoration:underline;text-underline-offset:3px;}
+
+  .wrap{max-width:920px;margin:0 auto;padding:0 28px;}
+
+  /* ---------- header ---------- */
+  .site-head{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:26px 0;border-bottom:1px solid var(--hair);
+  }
+  .brand{
+    font-family:"Fraunces",Georgia,serif;
+    font-weight:600;font-size:1.05rem;letter-spacing:0.14em;
+    text-transform:uppercase;color:var(--ink);
+  }
+  .nav a{
+    font-family:"IBM Plex Mono",monospace;
+    font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;
+    color:var(--slate);margin-left:26px;
+  }
+  .nav a:hover{color:var(--accent);text-decoration:none;}
+
+  /* ---------- hero ---------- */
+  .hero{padding:96px 0 84px;text-align:center;}
+
+  .eyebrow{
+    font-family:"IBM Plex Mono",monospace;
+    font-size:0.74rem;letter-spacing:0.34em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 22px;
+  }
+
+  .wordmark{
+    font-family:"Fraunces",Georgia,serif;
+    font-weight:600;
+    font-size:clamp(3.2rem,11vw,6.6rem);
+    line-height:0.96;letter-spacing:0.02em;
+    margin:0;color:var(--ink);
+  }
+
+  /* the signature: a crenellated hairline echoing a parapet wall */
+  .crenellation{
+    display:block;margin:28px auto 30px;width:min(280px,70%);height:20px;
+    color:var(--accent);
+  }
+  .crenellation path{stroke:currentColor;stroke-width:2;fill:none;}
+
+  .expansion{
+    font-family:"IBM Plex Mono",monospace;
+    font-size:0.82rem;letter-spacing:0.05em;
+    color:var(--slate);max-width:34ch;margin:0 auto 30px;line-height:1.8;
+  }
+  .expansion b{color:var(--ink);font-weight:500;}
+
+  .lede{
+    font-size:1.18rem;color:var(--ink);max-width:52ch;margin:0 auto 34px;
+  }
+
+  .affil{
+    font-family:"IBM Plex Mono",monospace;
+    font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;
+    color:var(--slate);
+    display:inline-block;padding:8px 16px;border:1px solid var(--hair);border-radius:2px;
+  }
+  .affil .ph{color:var(--accent);}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0;border-top:1px solid var(--hair);}
+
+  .label{
+    font-family:"IBM Plex Mono",monospace;
+    font-size:0.72rem;letter-spacing:0.28em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 22px;
+  }
+
+  .prose{max-width:var(--measure);}
+  .prose p{margin:0 0 20px;}
+  .prose p:last-child{margin-bottom:0;}
+  .prose .pillar{color:var(--ink);font-style:italic;}
+
+  /* ---------- contact ---------- */
+  .contact-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:26px;max-width:var(--measure);
+  }
+  .contact-grid dt{
+    font-family:"IBM Plex Mono",monospace;
+    font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;
+    color:var(--slate);margin-bottom:6px;
+  }
+  .contact-grid dd{margin:0;font-size:1.02rem;}
+  .contact-grid .ph{color:var(--accent);}
+
+  /* ---------- footer ---------- */
+  .site-foot{
+    padding:40px 0 56px;border-top:1px solid var(--hair);
+    display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-family:"IBM Plex Mono",monospace;
+    font-size:0.7rem;letter-spacing:0.1em;color:var(--slate);
+  }
+  .site-foot .mini{width:52px;height:12px;color:var(--hair);}
+  .site-foot .mini path{stroke:currentColor;stroke-width:2;fill:none;}
+
+  /* ---------- motion ---------- */
+  .rise{opacity:0;transform:translateY(14px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards;}
+  .rise.d1{animation-delay:.05s;}
+  .rise.d2{animation-delay:.16s;}
+  .rise.d3{animation-delay:.27s;}
+  .rise.d4{animation-delay:.38s;}
+  .rise.d5{animation-delay:.49s;}
+  @keyframes rise{to{opacity:1;transform:none;}}
+
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px;}
+
+  @media (prefers-reduced-motion:reduce){
+    .rise{animation:none;opacity:1;transform:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  @media (max-width:560px){
+    body{font-size:17px;}
+    .hero{padding:64px 0 56px;}
+    .nav a{margin-left:18px;}
+    .brand{font-size:0.95rem;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head wrap">
+  <span class="brand">Parapet</span>
+  <nav class="nav">
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" style="border-top:none;">
+    <div class="wrap">
+      <p class="eyebrow rise d1">Research Unit</p>
+      <h1 class="wordmark rise d2">PARAPET</h1>
+
+      <svg class="crenellation rise d2" viewBox="0 0 280 20" role="img" aria-label="Crenellated parapet motif">
+        <path d="M2 18 H30 V6 H58 V18 H86 V6 H114 V18 H142 V6 H170 V18 H198 V6 H226 V18 H254 V6 H278" />
+      </svg>
+
+      <p class="expansion rise d3">
+        <b>P</b>erception · <b>A</b>dversary-aware · <b>R</b>esilient<br>
+        <b>A</b>nd <b>P</b>redictive · <b>E</b>xplainable <b>T</b>rust
+      </p>
+
+      <p class="lede rise d4">
+        Trustworthy multimodal AI for security, human behaviour,
+        and resilient decision-making.
+      </p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <p class="label">About</p>
+      <div class="prose">
+        <p>
+          PARAPET Research Unit, within the Signal Processing, Artificial Intelligence and
+          Vision Technologies (SAIVT) research program at Queensland University of Technology,
+          studies how multimodal AI can be trusted where the stakes are highest.
+          We work at the meeting point of machine <span class="pillar">perception</span>,
+          <span class="pillar">adversarial robustness</span>, and human
+          <span class="pillar">behaviour</span> — building systems that stay reliable under
+          attack, explain the decisions they reach, and hold up in the contested,
+          high-consequence settings where failure is not an option.
+        </p>
+        <p>
+          Our remit is deliberately broad. It spans adversarial and defensive machine
+          learning, perception across vision, language, and signals, and the decision
+          systems that act on them. Wherever perception meets consequence — from security
+          operations to safety-critical autonomy — we ask what it takes to earn, and to
+          keep, justified trust.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <p class="label">Contact</p>
+      <dl class="contact-grid">
+        <div>
+          <dt>Enquiries</dt>
+          <dd><a href="mailto:t.warnakulasuriya@qut.edu.au">t.warnakulasuriya@qut.edu.au</a></dd>
+        </div>
+        <div>
+          <dd>Signal Processing, Artificial Intelligence and Vision Technologies (SAIVT) research program at Queensland University of Technology</dd>
+        </div>
+        <div>
+          <dt>Code</dt>
+          <dd><a href="https://github.com/parapet-research">github.com/parapet-research</a></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot wrap">
+  <span>© 2026 PARAPET Research</span>
+  <svg class="mini" viewBox="0 0 100 12" aria-hidden="true">
+    <path d="M2 10 H18 V3 H34 V10 H50 V3 H66 V10 H82 V3 H98" />
+  </svg>
+  <span>Perception · Trust</span>
+</footer>
+
+</body>
+</html>
