@@ -14,7 +14,7 @@ year: 2026
 # assets/images/publications/ (or a full URL). GIF, JPG, PNG, WebP, or an
 # MP4/WebM that plays as a silent loop. Placeholder until the real one exists:
 # change to e.g. "2026-corrupting-attention.gif".
-image: "placeholder.svg"
+image: "2026-attention_corruption_loop.mp4"
 
 authors:
   - name: "Ridma Jayasundara"
