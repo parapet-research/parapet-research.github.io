@@ -43,4 +43,5 @@ bibtex: |
   pages={369--378},
   year={2026},
   organization={Springer}
+  }
 ---
