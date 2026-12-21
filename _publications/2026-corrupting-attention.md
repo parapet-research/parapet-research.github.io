@@ -5,7 +5,7 @@
 title: "Corrupting Attention: Evasion-Based Adversarial Attacks on Encoder Attention in Detection Transformers"
 
 # Sorts the list, newest first. Use the arXiv v1 or publication date.
-date: 2026-08-07
+date: 2026-01-01
 
 venue: "Preprint"
 year: 2026
